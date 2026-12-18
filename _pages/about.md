@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Hello! I am a second-year Ph.D. student majoring in Applied Mathematics at UCLA, under the supervision of [Prof. Yifan Chen](https://yifanc96.github.io/) and [Prof. Ernest K. Ryu](https://ernestryu.com). 
+Hello! I am a second-year Ph.D. student in Applied Mathematics at UCLA, under the supervision of [Prof. Yifan Chen](https://yifanc96.github.io/) and [Prof. Ernest K. Ryu](https://ernestryu.com). 
 I previously received my M.S. in Mathematics and B.S. in Physics from Seoul National University.
 
 My research interests lie in the mathematical foundations of machine learning, with a focus on optimization, variational inference, and reinforcement learning for large language models.
