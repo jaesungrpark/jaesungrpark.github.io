@@ -8,6 +8,8 @@ permalink: /publication/2023-lora-replace
 date: 2023-01-01
 venue: 'NeurIPS 2023 Workshop on Diffusion Models'
 # slidesurl: 'http://academicpages.github.io/files/slides1.pdf'
-paperurl: 'https://neurips.cc/virtual/2023/74885'
+paperurl: 'https://openreview.net/forum?id=TV3puxNDAE'
 # citation: 'Your Name, You. (2009). &quot;Paper Title Number 1.&quot; <i>Journal 1</i>. 1(1).'
+figure: timelora.png
+figure_alt: "Unconditional CIFAR-10 samples generated with TimeLoRA."
 ---

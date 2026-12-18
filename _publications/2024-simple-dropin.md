@@ -10,4 +10,6 @@ venue: 'Transactions on Machine Learning Research'
 # slidesurl: 'http://academicpages.github.io/files/slides2.pdf'
 paperurl: 'https://openreview.net/forum?id=38P40gJPrI'
 # citation: 'Your Name, You. (2010). &quot;Paper Title Number 2.&quot; <i>Journal 1</i>. 1(2).'
+figure: dropin.png
+figure_alt: "LoRA conditions the query, key, value and output projections of a U-Net attention block."
 ---

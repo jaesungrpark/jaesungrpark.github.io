@@ -1,0 +1,22 @@
+{% assign year = post.date | date: "%Y" %}
+<article class="pub-entry">
+  <div class="pub-info">
+    <h3>
+      {% if post.paperurl %}
+        <a href="{{ post.paperurl | escape }}">{{ post.title | escape }}</a>
+      {% else %}
+        {{ post.title | escape }}
+      {% endif %}
+    </h3>
+    <p>{{ post.authors }}</p>
+    <p class="pub-venue">
+      <em>{{ post.venue | escape }}</em>{% unless post.venue contains year %}, {{ year }}{% endunless %}
+    </p>
+  </div>
+  {% if post.figure %}
+    {% assign src = "/images/publications/" | append: post.figure | relative_url %}
+    <a class="pub-figure" href="{{ src }}" aria-label="Enlarge figure for {{ post.title | escape }}">
+      <img src="{{ src }}" alt="{{ post.figure_alt | escape }}" loading="lazy">
+    </a>
+  {% endif %}
+</article>

@@ -8,9 +8,9 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-title                    : "Jaesung's website"
+title                    : "Home"
 title_separator          : "-"
-name                     : &name "Jaesung Ryan Park"
+name                     : &name "Jaesung R. Park"
 description              : &description "PhD student at UCLA MATH"
 url                      : https://jaesungrpark.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -58,7 +58,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : # Username
+  linkedin         : "jaesung-park-b06749432"
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
@@ -78,10 +78,10 @@ author:
 publication_category:
   # books:
   #   title: 'Books'
-  manuscripts:
-    title: 'Journal Articles'    
   conferences:
     title: 'Conference Papers'
+  manuscripts:
+    title: 'Journal Articles'
   preprints:
     title: 'Preprints'
   workshops:
@@ -187,6 +187,40 @@ exclude:
   - README
   - tmp
   - vendor
+  # AcademicPages examples and unused demo archives
+  - _posts/2012-08-14-blog-post-1.md
+  - _posts/2013-08-14-blog-post-2.md
+  - _posts/2014-08-14-blog-post-3.md
+  - _posts/2015-08-14-blog-post-4.md
+  - _posts/2199-01-01-future-post.md
+  - _portfolio/portfolio-1.md
+  - _portfolio/portfolio-2.html
+  - _talks/2012-03-01-talk-1.md
+  - _talks/2013-03-01-tutorial-1.md
+  - _talks/2014-02-01-talk-2.md
+  - _talks/2014-03-01-talk-3.md
+  - _teaching/2014-spring-teaching-1.md
+  - _teaching/2015-spring-teaching-2.md
+  - _pages/archive-layout-with-content.md
+  - _pages/category-archive.html
+  - _pages/collection-archive.html
+  - _pages/markdown.md
+  - _pages/non-menu-page.md
+  - _pages/page-archive.html
+  - _pages/portfolio.html
+  - _pages/tag-archive.html
+  - _pages/talkmap.html
+  - _pages/talks.html
+  - _pages/teaching.html
+  - _pages/year-archive.html
+  - markdown_generator
+  - talkmap
+  - files/paper1.pdf
+  - files/paper2.pdf
+  - files/paper3.pdf
+  - files/slides1.pdf
+  - files/slides2.pdf
+  - files/slides3.pdf
 keep_files:
   - .git
   - .svn
@@ -265,6 +299,7 @@ defaults:
       type: publications
     values:
       layout: single
+      sitemap: false
       author_profile: true
       share: true
       comments: true
@@ -285,6 +320,15 @@ defaults:
       layout: talk
       author_profile: true
       share: true
+  # Keep these URLs available without listing them in sitemap.xml.
+  - scope:
+      path: "_pages/terms.md"
+    values:
+      sitemap: false
+  - scope:
+      path: "CV_JRP (1).pdf"
+    values:
+      sitemap: false
 
 
 # Sass/SCSS
@@ -330,7 +374,7 @@ whitelist:
 #  - <base_path/categories/my-awesome-category/index.html ~> path: /categories/
 #  - <base_path/my-awesome-category/index.html ~> path: /
 category_archive:
-  type: liquid
+  type: false
   path: /categories/
 tag_archive:
   type: liquid
